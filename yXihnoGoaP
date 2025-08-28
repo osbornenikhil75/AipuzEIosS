@@ -1,0 +1,30 @@
+```python
+import random
+
+# Generate a random number between 1 and 100
+random_number = random.randint(1, 100)
+
+if random_number % 2 == 0:
+    print("The random number is even")
+else:
+    print("The random number is odd")
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 10) for _ in range(5)]
+
+print("Random list:", random_list)
+
+# Shuffle the list
+random.shuffle(random_list)
+
+print("Shuffled list:", random_list)
+
+# Calculate the sum of the list
+sum_list = sum(random_list)
+print("Sum of the list:", sum_list)
+
+# Generate a random string
+random_string = ''.join(random.choices('abcdefghijklmnopqrstuvwxyz', k=5))
+
+print("Random string:", random_string)
+```
